@@ -1,0 +1,22 @@
+# Ejecutables y archivos compilados
+*.exe
+*.o
+*.obj
+
+# Carpetas de compilación
+build/
+build-qt/
+out/
+cmake-build-*/
+
+# Archivos de CMake generados
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Configuración local de VS Code
+.vscode/
